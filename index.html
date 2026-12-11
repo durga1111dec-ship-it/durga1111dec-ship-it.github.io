@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Durga Kishor — Agentic AI Engineer · Portfolio</title>
+<meta name="description" content="Portfolio of Durga Kishor, Agentic AI Engineer: voice AI agents, multi-agent sales outreach with LangGraph, and a RAG knowledge chatbot with guardrails and evaluation.">
+<style>
+  :root { --bg: #0e1116; --panel: #161b22; --line: #2a3340; --text: #e8edf3; --muted: #94a1b2; --accent: #7c8cff;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.55; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 56px 20px 64px; }
+  .kicker { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: .02em; }
+  h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.05; margin: 8px 0 14px; letter-spacing: -.03em; }
+  .lead { color: var(--muted); font-size: 18px; max-width: 720px; margin: 0; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .links a { color: var(--text); text-decoration: none; border: 1px solid var(--line); background: var(--panel); padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 15px; }
+  .links a.primary { background: var(--accent); border-color: var(--accent); color: #0d1020; }
+  .links a:focus-visible, .card a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  h2 { font-size: 22px; margin: 56px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 960 / 595; object-fit: cover; object-position: top; display: block; border-bottom: 1px solid var(--line); }
+  .card .body { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card h3 { margin: 0; font-size: 19px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags span { font-size: 12px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); }
+  .card .acts { display: flex; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .card .acts a { font-size: 14px; font-weight: 700; text-decoration: none; padding: 8px 14px; border-radius: 9px; border: 1px solid var(--line); color: var(--text); }
+  .card .acts a.demo { color: #0d1020; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .skills div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .skills b { display: block; margin-bottom: 4px; }
+  .skills span { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 20px; }
+  footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Durga Kishor · Chennai, India</div>
+  <h1>Agentic AI Engineer</h1>
+  <p class="lead">I build production AI agents: voice agents that answer every call, multi-agent systems that research and write, and RAG assistants with guardrails and evaluation that companies can trust in front of customers.</p>
+  <div class="links">
+    <a class="primary" href="#projects">See projects</a>
+    <a href="https://www.linkedin.com/in/durga1111">LinkedIn</a>
+    <a href="https://github.com/durga1111dec-ship-it">GitHub</a>
+    <a href="mailto:durgadec369@gmail.com">Email me</a>
+  </div>
+
+  <h2 id="projects">Projects</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="images/voice.jpg" alt="Voice agent qualifying a real estate lead" loading="lazy">
+      <div class="body">
+        <h3>Voice AI Agents</h3>
+        <p>Phone agents that answer calls 24/7: a real estate lead qualifier that scores callers hot, warm or cold, and a home-services receptionist that spots emergencies and books jobs.</p>
+        <div class="tags"><span>Twilio Voice</span><span>FastAPI</span><span>Speech</span><span>CRM webhooks</span></div>
+        <div class="acts"><a class="demo" style="background:#7c8cff;border-color:#7c8cff" href="https://durga1111dec-ship-it.github.io/voice-ai-agents/">Live demo</a><a href="https://github.com/durga1111dec-ship-it/voice-ai-agents">Code</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="images/outreach.jpg" alt="Agents researching a company and drafting an email" loading="lazy">
+      <div class="body">
+        <h3>Multi-Agent Sales Outreach</h3>
+        <p>A LangGraph team of agents researches a company, scores fit, writes a personalized email with follow-ups, reviews its own work, and waits for human approval before sending.</p>
+        <div class="tags"><span>LangGraph</span><span>Human-in-the-loop</span><span>Critic loop</span><span>Grounded research</span></div>
+        <div class="acts"><a class="demo" style="background:#f5a524;border-color:#f5a524" href="https://durga1111dec-ship-it.github.io/sales-outreach-agents/">Live demo</a><a href="https://github.com/durga1111dec-ship-it/sales-outreach-agents">Code</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <img src="images/chatbot.jpg" alt="Chatbot answer with guardrail trace and cited source" loading="lazy">
+      <div class="body">
+        <h3>Knowledge Chatbot with Guardrails</h3>
+        <p>A RAG help-desk assistant that cites every answer, blocks prompt injection, redacts personal data and refuses rather than guesses, with an evaluation suite that gates CI.</p>
+        <div class="tags"><span>RAG</span><span>Guardrails</span><span>PII redaction</span><span>LLM evaluation</span></div>
+        <div class="acts"><a class="demo" style="background:#a78bfa;border-color:#a78bfa" href="https://durga1111dec-ship-it.github.io/knowledge-chatbot-guardrails/">Live demo</a><a href="https://github.com/durga1111dec-ship-it/knowledge-chatbot-guardrails">Code</a></div>
+      </div>
+    </article>
+  </div>
+
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div><b>Agentic AI</b><span>LangGraph, LangChain, CrewAI, MCP, multi-agent systems, OpenAI GPT-4 / GPT-5</span></div>
+    <div><b>RAG &amp; search</b><span>FAISS, ChromaDB, Azure AI Search, Databricks Vector Search, BM25</span></div>
+    <div><b>Fine-tuning &amp; governance</b><span>LoRA, QLoRA, Hugging Face, AI governance, LLM guardrails, evaluation</span></div>
+    <div><b>Backend &amp; cloud</b><span>Python, FastAPI, Docker, Kubernetes, Azure, AWS, GCP, Databricks, Snowflake</span></div>
+  </div>
+
+  <footer>© 2026 Durga Kishor · <a href="https://www.linkedin.com/in/durga1111">LinkedIn</a> · <a href="https://github.com/durga1111dec-ship-it">GitHub</a></footer>
+</div>
+</body>
+</html>
